@@ -70,6 +70,7 @@ Template:
 
 
 ### Delete Songs
+
 * As a logged in user I should be able to delete any songs I uploaded:
   * When I am on /songs/:songid I should:
     * Be able to delete any song that I personally uploaded
@@ -82,6 +83,7 @@ Template:
 ## Albums 
 
 ### See All Albums
+
 * As a logged in or logged out user I should be able to see all Albums:
   * When I am on /albums I should:
     * Be able to see any album that anyone has published
@@ -92,6 +94,7 @@ Template:
 
 
 ### Add Songs To Album 
+
 * As a logged in user I should be able to add songs to an Album I created:
   * When I am on /albums/:albumid I should:
     * Be able to add any song I have uploaded to the selected album
@@ -100,6 +103,7 @@ Template:
 
 
 ### Remove Songs From Album
+
 * As a logged in user I should be able to remove any song from the Album I created: 
   * When I am on /albums/:albumid I should:
     * Be able to remove a any song that I added into my album
@@ -109,10 +113,39 @@ Template:
 
 
 ### Delete Albums
+
 * As a logged in user I should be able to delete an album that I created:
   * When I am on /albums/:albumid I should: 
     * Be able to delete a whole album that I created 
       * This will get rid of the album but not the songs
         * or
       * This will delete all the songs included in the album so that no one has access to them anymore
+
+
+
+## Likes
+
+
+### View Likes
+
+* As a logged in or logged out user I should be able to view the likes on a song:
+  * When I am on /songs/:songid I should:
+    * Be able to see all the likes on any song that is in the 
+      * (maybe) see who liked it
+
+
+### Like A Song
+* As a logged in user I should be able to like any song:
+  * When I am on /songs/:songid I should:
+    * Be able to like any song that is available on the main song page
+      * Whether it be a song that I, a user, uploaded or another user has uploaded 
+        * Or
+      * Only being able to like a song that other users posted so being able to only view the likes on a songs I uploaded 
+
+
+### Unlike A Song
+* As a logged in user I should be able to unlike a song:
+  * When I am on /songs/:songid I should: 
+    * Be able to unlike any song that I previously liked
+      * I shouldn’t be able to unlike any other song I didn’t previously submit a like to
 
