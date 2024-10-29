@@ -38,6 +38,9 @@ Template:
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
+
+
+
 ## Songs
 
 ### See All Songs
@@ -74,3 +77,42 @@ Template:
         into. It should be removed from both
     * See that it was deleted from the main page or selection page
       * So that I know no one is able to continue to view it or listen to it
+
+
+## Albums 
+
+### See All Albums
+* As a logged in or logged out user I should be able to see all Albums:
+  * When I am on /albums I should:
+    * Be able to see any album that anyone has published
+      * So that I can see what others have posted or what spotify has to offer
+  * When I am on /albums/:albumid I should:
+    * Be able to see a specific album a user or I have created
+      *From a selection of albums that are available on the main album page
+
+
+### Add Songs To Album 
+* As a logged in user I should be able to add songs to an Album I created:
+  * When I am on /albums/:albumid I should:
+    * Be able to add any song I have uploaded to the selected album
+      * And seeing that it was added successfully to the album when the page refreshes and I navigate to the specific album again 
+      * For everyone to view, user or non-user
+
+
+### Remove Songs From Album
+* As a logged in user I should be able to remove any song from the Album I created: 
+  * When I am on /albums/:albumid I should:
+    * Be able to remove a any song that I added into my album
+      * So that the no one has access to the song when selecting that album
+        * Or 
+      * This will also delete the song from being able to be listened to and viewed by anyone else from the song or selected albums home page
+
+
+### Delete Albums
+* As a logged in user I should be able to delete an album that I created:
+  * When I am on /albums/:albumid I should: 
+    * Be able to delete a whole album that I created 
+      * This will get rid of the album but not the songs
+        * or
+      * This will delete all the songs included in the album so that no one has access to them anymore
+
