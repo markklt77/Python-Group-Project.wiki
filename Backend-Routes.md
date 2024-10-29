@@ -16,7 +16,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A user may update and delete their uploaded songs
   
   * `PUT /api/songs/:songId`
-  * `DELETE/api/songs/:songId`
+  * `DELETE /api/songs/:songId`
 
 ## Albums
 
