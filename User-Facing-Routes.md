@@ -1,5 +1,3 @@
-Template:
-
 ## `/login`
 
 ### Log in page
