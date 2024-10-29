@@ -42,13 +42,13 @@ FauxSpotifyClone, a Spotify clone, is a website for users to listen to songs/alb
 
 
 
-## Bonus Features
+# Bonus Features
 
-# WaveForms
+## WaveForms
 
 * All users should be able to see the wave forms for a song.
 
 
-# Search
+## Search
 * All users should be able to search for songs by artist or song name.
 * All users should be able to view the results of their search.
