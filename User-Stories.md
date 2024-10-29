@@ -149,3 +149,36 @@ Template:
     * Be able to unlike any song that I previously liked
       * I shouldn’t be able to unlike any other song I didn’t previously submit a like to
 
+
+
+## Playlist
+
+
+### View Playlists
+
+* As a logged in user I should be able to view my playlists:
+  * When I am on /playlists I should:
+    * Be able to view any playlist I have created
+
+
+
+
+### Add A Song To Playlist
+
+* As a logged in user I should be able to add songs to my playlist: 
+  * When I am on /songs/:songid I should:
+    * Be able to add that song to any playlist that I want
+      * There should be a button that makes the adding of the selected song to any selected playlist, that I created, as smooth as possible
+  * Or 
+  * When I am on /playlists/:playlistid I should:
+    * Be able to click an easy access button that lets me search for a song to add to the selected playlist
+
+
+### Remove Song From Playlist
+
+* As a logged in user I should be able to remove a song from my playlist:
+  * When I am on /playlists/:playlistid I should:
+    * Be able to remove any song that is in the selected playlist
+      * When selecting a song I should be able to have the ability to remove it from the playlist that I created and added it to
+
+
