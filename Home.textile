@@ -1,4 +1,4 @@
-Spotify
+# Spotify
 
 
 New account creation, log in, log out, and guest/demo login:
