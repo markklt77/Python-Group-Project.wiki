@@ -58,14 +58,19 @@ Template:
 
 ### Update Songs
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user I should be able to update a song I uploaded:
+  * When I am on /songs/:songid I should:
+    * Be able to update the song that I selected
+      * So I can shorten it, extend it, or just edit it for people to listen 
+    * See that it was updated within the main page or selection page
+      * So that I know that the song was updated 
+
 
 ### Delete Songs
-
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user I should be able to delete any songs I uploaded:
+  * When I am on /songs/:songid I should:
+    * Be able to delete any song that I personally uploaded
+      * So that I don’t have to continue to see that it is available for everyone to view, whether it’s the song home page or the album it was added 
+        into. It should be removed from both
+    * See that it was deleted from the main page or selection page
+      * So that I know no one is able to continue to view it or listen to it
