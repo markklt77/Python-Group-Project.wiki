@@ -1,20 +1,60 @@
-Template:
-
 # API-Routes
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## FauxComments
+## Songs
 
-* A logged in user may delete one of their own FauxComments, removing it from the list of visible FauxComments without causing a refresh/redirect.
+* A user may view all songs and get individual songs to play.
 
-  * `DELETE /api/fauxcomments/:id`
+  * `GET /api/songs/`
+  * `GET /api/songs/:songId`
 
-## FauxLikes
+* A user may upload songs
 
-* A logged in user can FauxLike or FauxUnlike a FauxTweet or FauxComment with visible confirmation without causing a refresh/redirect.
+  * `POST /api/songs`
+
+* A user may update and delete their uploaded songs
   
-  * `POST /api/fauxtweets/:id/likes`
-  * `POST /api/fauxcomments/:id/likes`
-  * `DELETE /api/fauxtweets/:id/likes`
-  * `DELETE /api/fauxcomments/:id/likes`
+  * `PUT /api/songs/:songId`
+  * `DELETE/api/songs/:songId`
+
+## Albums
+
+* A user may view all albums and get individual albums.
+
+  * `GET /api/albums/`
+  * `GET /api/albums/:albumId`
+
+* A user may add songs to an album they created
+
+  * `POST /api/albums/:albumId/songs`
+
+* A user may update and delete their uploaded albums
+  
+  * `PUT /api/albums/:albumId`
+  * `DELETE/api/albums/:albumId`
+
+## Likes
+
+* A user may view all likes on a song.
+
+  * `GET /api/songs/`
+  * `GET /api/songs/:songId`
+
+* A user may like and unlike a song
+
+  * `POST /api/likes/`
+  * `DELETE /api/likes/:likeId`
+
+## Playlists
+
+* A user may view all of their playlists and select individual playlists.
+
+  * `GET /api/users/playlists`
+  * `GET /api/users/playlists/:playlistId`
+
+* A user may add and remove songs from their playlists
+  
+  * `POST /api/playlists/`
+  * `DELETE /api/playlists/:songId`
+  
