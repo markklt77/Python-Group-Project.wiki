@@ -8,7 +8,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `GET /api/songs/`
 
-`{ 
+```js
+{ 
   songs: [
     {
       id: 1,
@@ -18,7 +19,8 @@ This web app uses the following API routes to dynamically update the page to cre
       length: "3:32"
     },
   ]
-}`
+}
+```
 
   * `GET /api/songs/:songId`
 
