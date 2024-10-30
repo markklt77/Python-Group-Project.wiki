@@ -47,7 +47,6 @@ This web app uses the following API routes to dynamically update the page to cre
 {
     title: "New",
     artist: "",
-    album: "",
     year: '',
     genre: '',
     likes: 0,
@@ -74,7 +73,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `DELETE /api/songs/:songId`
 
 ```js
-  { message: successfully deleted }
+  { message: "Successfully deleted" }
 ```
 
 ## Albums
@@ -110,17 +109,69 @@ This web app uses the following API routes to dynamically update the page to cre
 
   * `POST /api/albums/:albumId/songs`
 
+```js
+{
+      id: 1,
+      title: "Rock",
+      artist: "",
+      length: "3:32"
+    },
+```
+
 * A user may update and delete their uploaded albums
   
   * `PUT /api/albums/:albumId`
+
+```js
+{
+    id: 2,
+    title: "Album",
+    artist: "",
+    year: '',
+}
+```
+
   * `DELETE/api/albums/:albumId`
+
+```js
+{ message: "Successfully deleted" }
+```
 
 ## Likes
 
 * A user may view all likes on a song.
 
   * `GET /api/songs/`
+
+```js
+{ 
+  songs: [
+    {
+      id: 1,
+      title: "Rock",
+      artist: "",
+      album: "",
+      length: "3:32",
+      likes: 0
+    },
+  ]
+}
+```
+
   * `GET /api/songs/:songId`
+
+```js
+{
+    id: 2,
+    title: "Roll",
+    artist: "",
+    album: "",
+    year: '',
+    genre: '',
+    likes: '',
+    length: "2:59",
+},
+```
 
 * A user may like and unlike a song
 
@@ -132,10 +183,43 @@ This web app uses the following API routes to dynamically update the page to cre
 * A user may view all of their playlists and select individual playlists.
 
   * `GET /api/users/playlists`
+
+```js
+{
+    id: 1,
+    title: "Playlist1",
+    length: "2:59",
+},
+```
+
   * `GET /api/users/playlists/:playlistId`
+
+```js
+{
+    id: 1,
+    title: "Playlist1",
+    length: "2:59",
+    songs: []
+},
+```
 
 * A user may add and remove songs from their playlists
   
   * `POST /api/playlists/`
+
+```js
+{
+      id: 1,
+      title: "Rock",
+      artist: "",
+      album: "",
+      length: "3:32"
+},
+```
+
   * `DELETE /api/playlists/:songId`
+
+```js
+{ message: "Successfully deleted" }
+```
   
