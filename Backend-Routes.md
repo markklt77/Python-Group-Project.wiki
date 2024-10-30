@@ -65,7 +65,7 @@ This web app uses the following API routes to dynamically update the page to cre
     artist: "Someone",
     album: "Something",
     year: 2024,
-    genre: Jazz,
+    genre: "Jazz",
     likes: 0,
     length: "6:56",
 },
