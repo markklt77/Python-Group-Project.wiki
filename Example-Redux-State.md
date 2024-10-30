@@ -13,13 +13,11 @@
       1: {
          id: 1,
          title: "Album1",
-         description: "",
          song_ids: [1, 2, 3, 4]
       },
       2: {
          id: 2,
          title: "Album2",
-         description: "",
          song_ids: [5, 6, 7, 8]
       },
    },
