@@ -4,7 +4,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Songs
 
-* A user may view all songs and get individual songs to play.
+* A user may view all songs.
 
   * `GET /api/songs/`
 
@@ -22,8 +22,11 @@ This web app uses the following API routes to dynamically update the page to cre
 }
 ```
 
+* or get individual songs
+
   * `GET /api/songs/:songId`
 
+```js
 {
     id: 2,
     title: "Roll",
@@ -34,22 +37,74 @@ This web app uses the following API routes to dynamically update the page to cre
     likes: '',
     length: "2:59",
 },
+```
 
 * A user may upload songs
 
   * `POST /api/songs`
 
+```js
+{
+    title: "New",
+    artist: "",
+    album: "",
+    year: '',
+    genre: '',
+    likes: 0,
+    length: "4:06",
+},
+```
+
 * A user may update and delete their uploaded songs
   
   * `PUT /api/songs/:songId`
+
+```js
+{
+    title: "Smooth",
+    artist: "Someone",
+    album: "Something",
+    year: 2024,
+    genre: Jazz,
+    likes: 0,
+    length: "6:56",
+},
+```
+
   * `DELETE /api/songs/:songId`
+
+```js
+  { message: successfully deleted }
+```
 
 ## Albums
 
 * A user may view all albums and get individual albums.
 
   * `GET /api/albums/`
+
+```js
+{ albums: [
+    {
+      id: 2,
+      title: "Album",
+      artist: "",
+      year: '',
+    },
+  ]
+}
+```
+
   * `GET /api/albums/:albumId`
+
+```js
+{
+    id: 2,
+    title: "Album",
+    artist: "",
+    year: '',
+    songs: []
+},
 
 * A user may add songs to an album they created
 
