@@ -7,7 +7,31 @@ This web app uses the following API routes to dynamically update the page to cre
 * A user may view all songs and get individual songs to play.
 
   * `GET /api/songs/`
+
+{ 
+  songs: [
+    {
+      id: 1,
+      title: "Rock",
+      artist: "",
+      album: "",
+      length: "3:32"
+    },
+  ]
+}
+
   * `GET /api/songs/:songId`
+
+{
+    id: 2,
+    title: "Roll",
+    artist: "",
+    album: "",
+    year: '',
+    genre: '',
+    likes: '',
+    length: "2:59",
+},
 
 * A user may upload songs
 
