@@ -170,7 +170,6 @@ This web app uses the following API routes to dynamically update the page to cre
     year: '',
     genre: '',
     likes: '',
-    length: "2:59",
 },
 ```
 
@@ -197,8 +196,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ```js
 {
     id: 1,
-    title: "Playlist1",
-    length: "2:59",
+    name: "Playlist1",
 },
 ```
 
@@ -207,8 +205,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ```js
 {
     id: 1,
-    title: "Playlist1",
-    length: "2:59",
+    name: "Playlist1",
     songs: []
 },
 ```
@@ -222,8 +219,7 @@ This web app uses the following API routes to dynamically update the page to cre
       id: 1,
       title: "Rock",
       artist: "",
-      album: "",
-      length: "3:32"
+      album: ""
 },
 ```
 
