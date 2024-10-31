@@ -177,7 +177,16 @@ This web app uses the following API routes to dynamically update the page to cre
 * A user may like and unlike a song
 
   * `POST /api/likes/`
+
+```js
+{ message: "Success" }
+```
+
   * `DELETE /api/likes/:likeId`
+
+```js
+{ message: "Successfully deleted" }
+```
 
 ## Playlists
 
