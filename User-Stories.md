@@ -181,3 +181,24 @@
       * When selecting a song I should be able to have the ability to remove it from the playlist that I created and added it to
 
 
+
+## Bonus
+
+### WaveForms
+
+* As a logged in or logged out user I should be able to see wave forms for a song
+  * When I am listening to a song on `/song/:songid` I should:
+    * Be able to see the waveforms of that song that is playing
+      * So that the listening experience can also have a visualization portion that will allow the user to see how the song waves form in real time. 
+
+
+### Search
+
+* As a logged in or logged out user I should be able to search for any song
+  * When I am on `/songs` I should: 
+    * Be able to use a search bar located on the page to search for a song
+      * As a user I want to be able to search for a song by artist or song name and see all results that match what I had searched for.
+
+
+
+
