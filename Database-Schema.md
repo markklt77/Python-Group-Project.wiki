@@ -8,8 +8,8 @@
 | username       | string    | not null,                 |
 | email          | string    | not null, unique          |
 | hashedPassword | string    | not null                  |
-| created_at     | datetime  | not null                  |
-| updated-at     | datetime  | not null                  |
+| createdAt      | datetime  | not null                  |
+| updatedAt      | datetime  | not null                  |
 
 
 ## `songs`
@@ -21,8 +21,8 @@
 | url         | string    | not null              |
 | userId      | integer   | not null, foreign key |
 | genre       | string    | not null              |
-| created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| createdAt   | datetime  | not null              |
+| updatedAt   | datetime  | not null              |
 
 * `userId` references `users` table
 
@@ -34,8 +34,8 @@
 | id            | integer   | not null, primary key |
 | title         | string    | not null              |
 | userId        | integer   | not null, foreign key |
-| created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| createdAt     | datetime  | not null              |
+| updatedAt     | datetime  | not null              |
 
 * `userId` references `users` table
 
@@ -45,12 +45,12 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| song_id       | integer   | not null, foreign key |
-| album_id      | integer   | not null, foreign key |
+| songId        | integer   | not null, foreign key |
+| albumId       | integer   | not null, foreign key |
 | addedAt       | datetime  | not null              |
 
-* `song_id` references `songs` table
-* `album_id` references `albums` table
+* `songId` references `songs` table
+* `albumId` references `albums` table
 
 
 ## `likes`
@@ -59,11 +59,11 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | userId        | integer   | not null, foreign key          |
-| song_id       | integer   | not null, foreign key          |
+| songId        | integer   | not null, foreign key          |
 | likedAt       | datetime  | not null                       |
 
 * `userId` references `users` table
-* `song_id` references `songs` table
+* `songId` references `songs` table
 
 
 ## `playlists`
@@ -72,9 +72,9 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | name          | string    | not null              |
-| user_id       | integer   | not null, foreign key |
+| userId        | integer   | not null, foreign key |
 
-* `user_id` references `users` table
+* `userId` references `users` table
 
 
 ## `playlistSongs`
@@ -82,9 +82,9 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| playlist_id   | integer   | not null, foreign key |
-| song_id       | integer   | not null, foreign key |
+| playlistId    | integer   | not null, foreign key |
+| songId        | integer   | not null, foreign key |
 | addedAt       | datetime  | not null              |
 
-* `playlist_id` references `playlists` table
-* `song_id` references `songs` table
+* `playlistId` references `playlists` table
+* `songId` references `songs` table
