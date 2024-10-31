@@ -6,10 +6,11 @@
 | firstName      | string    |                           |
 | lastName       | string    |                           |
 | username       | string    | not null,                 |
-| email          | string    | not null, indexed, unique |
-| hashedPassword | string    | not null, indexed, unique |
+| email          | string    | not null, unique          |
+| hashedPassword | string    | not null                  |
 | created_at     | datetime  | not null                  |
 | updated-at     | datetime  | not null                  |
+
 
 ## `songs`
 
@@ -24,6 +25,7 @@
 | updated-at  | datetime  | not null              |
 
 * `userId` references `users` table
+
 
 ## `albums`
 
