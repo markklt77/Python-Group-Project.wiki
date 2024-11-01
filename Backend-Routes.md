@@ -119,20 +119,17 @@ This web app uses the following API routes to dynamically update the page to cre
     },
 ```
 
-* A user may update and delete their uploaded albums
-  
-  * `PUT /api/albums/:albumId`
-
-```js
-{
-    id: 2,
-    title: "Album",
-    artist: "",
-    year: '',
-}
-```
+* A user may delete their uploaded albums
 
   * `DELETE/api/albums/:albumId`
+
+```js
+{ message: "Successfully deleted" }
+```
+
+* A user may delete songs from their albums
+
+  * `DELETE /api/albums/:albumId/:songId`
 
 ```js
 { message: "Successfully deleted" }
@@ -141,23 +138,6 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Likes
 
 * A user may view all likes on a song.
-
-  * `GET /api/songs/`
-
-```js
-{ 
-  songs: [
-    {
-      id: 1,
-      title: "Rock",
-      artist: "",
-      album: "",
-      length: "3:32",
-      likes: 0
-    },
-  ]
-}
-```
 
   * `GET /api/songs/:songId`
 
