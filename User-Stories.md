@@ -95,7 +95,7 @@
 ### Add Songs To Album 
 
 * As a logged in user I should be able to add songs to an Album I created:
-  * When I am on `/albums/:albumid` I should:
+  * When I am on `/albums/:albumid/songs` I should:
     * Be able to add any song I have uploaded to the selected album
       * And seeing that it was added successfully to the album when the page refreshes and I navigate to the specific album again 
       * For everyone to view, user or non-user
@@ -104,7 +104,7 @@
 ### Remove Songs From Album
 
 * As a logged in user I should be able to remove any song from the Album I created: 
-  * When I am on `/albums/:albumid` I should:
+  * When I am on `/albums/:albumid/:songid` I should:
     * Be able to remove a any song that I added into my album
       * So that the no one has access to the song when selecting that album
         * Or 
