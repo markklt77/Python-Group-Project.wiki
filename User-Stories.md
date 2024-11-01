@@ -176,7 +176,8 @@
 ### Remove Song From Playlist
 
 * As a logged in user I should be able to remove a song from my playlist:
-  * When I am on `/playlists/:playlistid` I should:
+  * When I am on `/playlists/:playlistid/:songid
+` I should:
     * Be able to remove any song that is in the selected playlist
       * When selecting a song I should be able to have the ability to remove it from the playlist that I created and added it to
 
