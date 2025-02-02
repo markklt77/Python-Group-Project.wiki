@@ -1,6 +1,6 @@
 # MVP List
 
-FauxSpotifyClone, a Spotify clone, is a website for users to listen to songs/albums and make playlists.
+Spotify2, a Spotify clone, is a website for users to listen to songs/albums and make playlists.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
