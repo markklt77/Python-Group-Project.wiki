@@ -1,6 +1,6 @@
 Welcome to the Spotify2 wiki!
 
-These documents contain planning information for the Web Chord App:
+These documents contain planning information for the Spotify2 App:
 1. [MVP List](https://github.com/markklt77/Python-Group-Project/wiki/*-MVP-List-*)
 2. [Backend Routes](https://github.com/markklt77/Python-Group-Project/wiki/Backend-Routes)
 3. [Database Schema](https://github.com/markklt77/Python-Group-Project/wiki/Database-Schema)
